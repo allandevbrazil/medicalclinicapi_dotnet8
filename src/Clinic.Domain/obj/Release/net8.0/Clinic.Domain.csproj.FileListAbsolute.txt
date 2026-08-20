@@ -1,0 +1,11 @@
+C:\Users\user\OneDrive\Documentos\projetos\clinic-api-dotnet8-postgres\clinic-api\src\Clinic.Domain\bin\Release\net8.0\Clinic.Domain.deps.json
+C:\Users\user\OneDrive\Documentos\projetos\clinic-api-dotnet8-postgres\clinic-api\src\Clinic.Domain\bin\Release\net8.0\Clinic.Domain.dll
+C:\Users\user\OneDrive\Documentos\projetos\clinic-api-dotnet8-postgres\clinic-api\src\Clinic.Domain\bin\Release\net8.0\Clinic.Domain.pdb
+C:\Users\user\OneDrive\Documentos\projetos\clinic-api-dotnet8-postgres\clinic-api\src\Clinic.Domain\obj\Release\net8.0\Clinic.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\OneDrive\Documentos\projetos\clinic-api-dotnet8-postgres\clinic-api\src\Clinic.Domain\obj\Release\net8.0\Clinic.Domain.AssemblyInfoInputs.cache
+C:\Users\user\OneDrive\Documentos\projetos\clinic-api-dotnet8-postgres\clinic-api\src\Clinic.Domain\obj\Release\net8.0\Clinic.Domain.AssemblyInfo.cs
+C:\Users\user\OneDrive\Documentos\projetos\clinic-api-dotnet8-postgres\clinic-api\src\Clinic.Domain\obj\Release\net8.0\Clinic.Domain.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Documentos\projetos\clinic-api-dotnet8-postgres\clinic-api\src\Clinic.Domain\obj\Release\net8.0\Clinic.Domain.dll
+C:\Users\user\OneDrive\Documentos\projetos\clinic-api-dotnet8-postgres\clinic-api\src\Clinic.Domain\obj\Release\net8.0\refint\Clinic.Domain.dll
+C:\Users\user\OneDrive\Documentos\projetos\clinic-api-dotnet8-postgres\clinic-api\src\Clinic.Domain\obj\Release\net8.0\Clinic.Domain.pdb
+C:\Users\user\OneDrive\Documentos\projetos\clinic-api-dotnet8-postgres\clinic-api\src\Clinic.Domain\obj\Release\net8.0\ref\Clinic.Domain.dll
